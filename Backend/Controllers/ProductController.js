@@ -58,7 +58,7 @@ const getAllProducts = async (req, res, next) => {
       featured,
       sort,
       page = 1,
-      limit = 10,
+      limit = 100,
     } = req.query;
 
     const query = {};

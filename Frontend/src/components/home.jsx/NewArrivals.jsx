@@ -140,7 +140,7 @@ const NewArrivals = () => {
         {/* Header */}
         <div className="text-center mb-12 sm:mb-16">
 
-          <p className="text-[10px] sm:text-xs uppercase tracking-[0.35em] text-gray-500">
+          <p className="text-[10px] sm:text-xs uppercase tracking-[0.35em] text-blue-500">
             CLOTHIFY / NEW SEASON
           </p>
 
